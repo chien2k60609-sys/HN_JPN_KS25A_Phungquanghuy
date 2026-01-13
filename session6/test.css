@@ -1,0 +1,24 @@
+h1{
+    background-color: yellow;
+    text-align: center;
+    
+}
+body{
+    font-family: cursive;
+    background-color: rgb(239, 238, 237);
+    color: #92400e;
+}
+div{
+    background-color: aliceblue;
+}
+.menu{
+    text-align: center;
+}
+.test{
+    text-decoration: none;
+}
+.on{
+    text-align: center;
+    background-color: #78350f;
+    color: white;
+}
